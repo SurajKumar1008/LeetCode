@@ -23,7 +23,7 @@
         queue.offer(root);
         boolean leftToRight = true;
 
-        while (!queue.isEmpty()) {
+        while (!queue.isEmpty())  {
             int size = queue.size();
             LinkedList<Integer> level = new LinkedList<>();
 
@@ -41,7 +41,7 @@
             }
 
             result.add(level);
-            leftToRight = !leftToRight;
+            leftToRight =! leftToRight;
         }
 
         return result;
