@@ -10,6 +10,6 @@ class Solution {
             map.computeIfAbsent(key, k -> new ArrayList<>()).add(str);
         }
         return new ArrayList<>(map.values());
-    }
+    } 
 }
 
